@@ -1,4 +1,5 @@
 <h1 align="center">电视壳子（ShellTV）</h1>
+<h1 align="center">项目已经迁移至 https://github.com/yuezhi0815/ShellTV-public </h1>
 <img src="./images/shelltv_white.jpg" alt="My Image" width="100"/>
 
 - [快速上手](#-快速上手)
